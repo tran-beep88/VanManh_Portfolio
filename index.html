@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Hoàng Văn Mạnh</title>
+    <!-- Font chữ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Thư viện icon Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Biểu tượng Tab trình duyệt -->
+     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='%23eff6ff' stroke='%23bfdbfe' stroke-width='2'/%3E%3Cpath d='M9 11l5 5-5 5M16 21h7' stroke='%232563eb' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+    <!-- Phần LK html&css -->
+    <link rel="stylesheet" href="portfolioHVM.css">
+    
+</head>
+<body>
+
+    <!-- HEADER-->
+    <header class="header">
+        <div class="container clearfix">
+            <a href="#trang-chu" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-terminal"></i></span>
+                <span class="logo-name">vanmanh.dev</span>
+            </a>
+
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#trang-chu" class="nav-link active">Trang chủ</a></li>
+                    <li><a href="#gioi-thieu" class="nav-link">Giới thiệu</a></li>
+                    <li><a href="#ky-nang" class="nav-link">Kỹ năng & Kinh nghiệm</a></li>
+                    <li><a href="#du-an" class="nav-link">Dự án</a></li>
+                    <li><a href="#lien-he" class="nav-link">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. TRANG CHỦ -->
+    <section id="trang-chu" class="hero">
+        <div class="container">
+            <p class="hero-subtitle">Sinh viên CNTT - Đại học Vinh</p>
+            <h1 class="hero-title">Xin chào, tôi là <span class="highlight">Hoàng Văn Mạnh</span></h1>
+            <p class="hero-content">
+                Với niềm đam mê công việc lập trình, tôi luôn mong muốn học hỏi và không ngừng phát triển 
+                kiến thức cũng như kỹ năng của mình. Bên cạnh trách nhiệm công việc và kỹ năng làm việc nhóm, 
+                mục tiêu của tôi là trở thành một Lập trình viên cấp cao.
+            </p>
+            <div class="button-list">
+                <div class="button">
+                    <a href="#du-an">Xem dự án</a>
+                </div>
+                <div class="button button-outline">
+                    <a href="#lien-he">Liên hệ ngay</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. GIỚI THIỆU -->
+    <section id="gioi-thieu" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Giới thiệu bản thân</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-wrapper clearfix">
+                <!-- Cột trái: Ảnh cá nhân -->
+                <div class="about-img interactive-card">
+                 <img src="./AnhCaNhan.jpg" alt="Hoàng Văn Mạnh" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                </div>
+
+                <!-- Cột phải: Thông tin chi tiết -->
+                <div class="about-info">
+                    <h3>Thông tin sinh viên & Định hướng</h3>
+                    <p class="justify">
+                        Tôi hiện là sinh viên chuyên ngành Công nghệ Thông tin tại Trường Đại học Vinh. 
+                        Trong quá trình học tập và rèn luyện, tôi tập trung xây dựng nền tảng vững chắc về lập trình 
+                        phần mềm, thiết kế website cũng như tích lũy kinh nghiệm thực tế thông qua việc hỗ trợ kỹ thuật 
+                        máy tính cho sinh viên trong trường.
+                    </p>
+                    <ul class="info-list">
+                        <li><b>Họ và tên:</b> Hoàng Văn Mạnh</li>
+                        <li><b>Ngày sinh:</b> 03/05/2007</li>
+                        <li><b>Giới tính:</b> Nam</li>
+                        <li><b>Trường Đại học:</b> Đại học Vinh</li>
+                        <li><b>Ngành:</b> Công nghệ Thông tin</li>
+                        <li><b>Điện thoại:</b> 0338295207</li>
+                        <li><b>Email:</b> hoangmanhh35vn@gmail.com</li>
+                        <li><b>Địa chỉ:</b> 182 Lê Duẩn, Trường Thi, Nghệ An</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. KỸ NĂNG & KINH NGHIỆM -->
+    <section id="ky-nang" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kỹ năng & Kinh nghiệm</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- 3 cột kỹ năng -->
+            <div class="skills-wrapper clearfix">
+                <div class="block-item interactive-card">
+                    <div class="icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="block-title">Lập trình Phần mềm</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i>Lập trình hướng đối tượng C++</li>
+                        <li><i class="fa-solid fa-check"></i>Cấu trúc dữ liệu & Giải thuật</li>
+                        <li><i class="fa-solid fa-check"></i>Python (CustomTkinter, yt-dlp)</li>
+                        <li><i class="fa-solid fa-check"></i>Cơ sở dữ liệu SQL Server</li>
+                    </ul>
+                </div>
+
+                <div class="block-item interactive-card">
+                    <div class="icon">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+                    <h3 class="block-title">Thiết kế & Phát triển Web</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i>HTML5, CSS3 & Figma</li>
+                        <li><i class="fa-solid fa-check"></i>Xây dựng bố cục Float & Flex</li>
+                        <li><i class="fa-solid fa-check"></i>Thiết kế giao diện tối giản, dễ dùng</li>
+                        <li><i class="fa-solid fa-check"></i>Tùy biến giao diện Web bán hàng</li>
+                    </ul>
+                </div>
+
+                <div class="block-item interactive-card">
+                    <div class="icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="block-title">Phần mềm & Phần cứng PC, Máy in</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i>Cài đặt Windows, Office & phần mềm</li>
+                        <li><i class="fa-solid fa-check"></i>Khắc phục lỗi hệ thống, tối ưu hiệu năng</li>
+                        <li><i class="fa-solid fa-check"></i>Kiểm tra, vệ sinh & thay thế linh kiện</li>
+                        <li><i class="fa-solid fa-check"></i>Sửa chữa, lắp đặt máy in & máy tính </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Khối Kinh nghiệm & Giấy chứng nhận -->
+            <div class="experience-box interactive-card clearfix">
+                <div class="exp-text">
+                    <span class="exp-badge">Kinh nghiệm • 1 Năm</span>
+                    <h3>Kỹ thuật viên Đội Cứu Hộ Máy Tính Trường Đại học Vinh (VinhUni)</h3>
+                    <p class="justify">
+                        Có 1 năm kinh nghiệm hoạt động trực tiếp tại Đội Cứu hộ Máy tính VinhUni (Trường Kỹ thuật 
+                        và Công nghệ - Đại học Vinh). Tham gia hỗ trợ cài đặt phần mềm, sửa lỗi hệ điều hành, 
+                        vệ sinh và khắc phục sự cố phần cứng laptop/PC miễn phí cho sinh viên, qua đó rèn luyện 
+                        tinh thần trách nhiệm cao và kỹ năng làm việc nhóm hiệu quả.
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i>Xử lý hàng trăm trường hợp lỗi phần mềm & phần cứng cho thầy cô và sinh viên</li>
+                        <li><i class="fa-solid fa-check"></i>Được trao Giấy chứng nhận hoàn thành xuất sắc nhiệm vụ tại Đội</li>
+                    </ul>
+                </div>
+
+                <div class="exp-cert">
+                    <img src="./GiayChungNhan.jpg" alt="Giấy chứng nhận Đội Cứu hộ Máy tính VinhUni" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DỰ ÁN TIÊU BIỂU -->
+    <section id="du-an" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dự án tiêu biểu</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="gallery clearfix">
+                <!-- Dự án 1 -->
+                <div class="project-card interactive-card">
+                    <div class="project-img">
+                        <img src="./QuanLySv.png" alt="Hệ thống Quản lý Sinh viên C++" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tag">C++ / OOP</div>
+                        <h3>Hệ thống Quản lý Sinh viên</h3>
+                        <p>
+                            Ứng dụng console viết bằng C++ áp dụng lập trình hướng đối tượng: thêm, sửa, xóa, 
+                            tìm kiếm theo lớp, sắp xếp theo GPA/tên và xuất bảng thống kê chi tiết.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dự án 2 -->
+                <div class="project-card interactive-card">
+                    <div class="project-img">
+                        <img src="./DuAnTaiVideo.png" alt="TikTok & Douyin Downloader" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tag">Python / Desktop App</div>
+                        <h3>Công cụ Tải Video Chất lượng cao</h3>
+                        <p>
+                            Phần mềm giao diện đồ họa trên Windows phát triển bằng Python (CustomTkinter & yt-dlp), 
+                            hỗ trợ tự động sinh Cookie và tải video TikTok, Douyin gốc không dính logoApp.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dự án 3 -->
+                <div class="project-card interactive-card">
+                    <div class="project-img">
+                        <img src="./DoAnWebBH.png" alt="Dự án Web Bán Hàng Aura Wear" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tag">Web Design / E-Commerce</div>
+                        <h3>Dự án Web Bán Hàng</h3>
+                        <p>
+                            Thiết kế và xây dựng giao diện website bán hàng thời trang trực tuyến (Aura Wear) 
+                            với bố cục danh mục sản phẩm, hiển thị giá khuyến mãi và giỏ hàng...
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LIÊN HỆ -->
+    <section id="lien-he" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Liên hệ</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-icon">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+                <p class="contact-desc">
+                    Kết nối với tôi qua thông tin bên dưới hoặc để lại lời nhắn trực tiếp nhé:
+                </p>
+
+                <div class="contact-details">
+                    <span><i class="fa-solid fa-phone"></i> 0338295207</span>
+                    <span><i class="fa-solid fa-envelope"></i> hoangmanhh35vn@gmail.com</span>
+                    <span><i class="fa-solid fa-location-dot"></i> 182 Lê Duẩn, Trường Thi, Nghệ An</span>
+                </div>
+
+                <form action="#" method="get" class="contact-form">
+                    <input type="text" placeholder="Họ và tên của bạn" required>
+                    <input type="email" placeholder="Địa chỉ Email" required>
+                    <textarea rows="4" placeholder="Nội dung lời nhắn..." required></textarea>
+                    <br>
+                    <input type="submit" value="Gửi lời nhắn">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer class="footer">
+        <div class="container">
+            <div class="underline"></div>
+            <p class="copyright">@copyright: Hoàng Văn Mạnh - Sinh viên - CNTT Đại học Vinh (2026)</p>
+        </div>
+    </footer>
+
+    <!-- Script nhỏ giúp giữ dấu gạch chân ở mục menu vừa bấm hoặc đang cuộn tới -->
+    <script>
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('section');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                navLinks.forEach(item => item.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            if (current) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+
+        // Hiệu ứng bấm vào các ô Kỹ năng, Kinh nghiệm, Dự án sẽ nổi lên kèm bóng đổ
+        const cards = document.querySelectorAll('.interactive-card');
+        cards.forEach(card => {
+            card.addEventListener('click', function () {
+                const isLifted = this.classList.contains('is-lifted');
+                cards.forEach(c => c.classList.remove('is-lifted'));
+                if (!isLifted) {
+                    this.classList.add('is-lifted');
+                }
+            });
+        });
+
+        // Hiệu ứng nhấp vào ảnh sẽ sáng lên (nhấp lần nữa trở về mức tối nhẹ ban đầu)
+        const dimImages = document.querySelectorAll('.dim-img');
+        dimImages.forEach(img => {
+            img.addEventListener('click', function (e) {
+                e.stopPropagation();
+                this.classList.toggle('is-bright');
+
+                const parentCard = this.closest('.interactive-card');
+                if (parentCard) {
+                    cards.forEach(c => c.classList.remove('is-lifted'));
+                    parentCard.classList.add('is-lifted');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

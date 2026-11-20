@@ -1,0 +1,546 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1e293b;
+    background-color: #ffffff;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Kỹ thuật Clearfix */
+.clearfix::after {
+    clear: both;
+    content: ".";
+    display: block;
+    height: 0;
+    line-height: 0;
+    visibility: hidden;
+}
+
+.container {
+    width: 1140px;
+    max-width: 92%;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 70px 0;
+    scroll-margin-top: 70px; /* Tránh bị header che mất tiêu đề khi bấm menu */
+}
+
+.bg-light {
+    background-color: #f8fafc;
+}
+
+/* Tiêu đề từng phần */
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-header h2 {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.title-underline {
+    height: 3px;
+    background-color: #2563eb;
+    width: 65px;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* ================= HEADER CỐ ĐỊNH & LOGO ================= */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+    background-color: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    float: left;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 34px;
+    height: 34px;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.logo-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+}
+
+.navigation {
+    float: right;
+    margin-top: 5px;
+}
+
+.navigation li {
+    display: inline-block;
+    margin-left: 28px;
+}
+
+.navigation li a {
+    display: inline-block;
+    color: #475569;
+    font-weight: 500;
+    font-size: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.navigation li a:hover {
+    color: #0f172a;
+}
+
+/* Dấu gạch chân*/
+.navigation li a.active {
+    color: #2563eb;
+    font-weight: 600;
+    border-bottom: 2px solid #2563eb;
+}
+
+/* ================= 1. TRANG CHỦ / HERO ================= */
+.hero {
+    padding: 95px 0;
+    text-align: center;
+    scroll-margin-top: 70px;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+}
+
+.hero-title {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: #0f172a;
+    letter-spacing: -1px;
+}
+
+.highlight {
+    color: #2563eb;
+}
+
+.hero-content {
+    width: 720px;
+    max-width: 100%;
+    margin: 0 auto 36px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.button {
+    display: inline-block;
+    background-color: #0f172a;
+    padding: 12px 28px;
+    border-radius: 999px;
+    margin: 0 8px;
+    border: 1px solid #0f172a;
+}
+
+.button a {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.button:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.button-outline {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+}
+
+.button-outline a {
+    color: #0f172a;
+}
+
+.button-outline:hover {
+    background-color: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.button-outline:hover a {
+    color: #0f172a;
+}
+
+/* ================= 2. GIỚI THIỆU ================= */
+.about-img {
+    float: left;
+    width: 32%;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    background-color: #0f172a;
+}
+
+.about-img img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.about-info {
+    float: right;
+    width: 63%;
+}
+
+.about-info h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #0f172a;
+}
+
+.justify {
+    text-align: justify;
+    color: #475569;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.info-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 15px;
+    color: #334155;
+}
+
+.info-list li b {
+    display: inline-block;
+    width: 155px;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* ================= 3. KỸ NĂNG & KINH NGHIỆM ================= */
+.interactive-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.interactive-card:hover,
+.interactive-card.is-lifted {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+    border-color: #93c5fd;
+}
+
+.dim-img {
+    filter: brightness(0.78);
+    cursor: pointer;
+    transition: filter 0.35s ease;
+}
+
+.dim-img:hover {
+    filter: brightness(0.88);
+}
+
+.dim-img.is-bright {
+    filter: brightness(1.03);
+}
+
+/* ================= 3. KỸ NĂNG & KINH NGHIỆM ================= */
+.block-item {
+    width: 32%;
+    float: left;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 25px 20px;
+    margin-right: 2%;
+    min-height: 290px;
+}
+
+.block-item:last-child {
+    margin-right: 0;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #2563eb;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eff6ff;
+}
+
+.icon i {
+    font-size: 24px;
+    color: #2563eb;
+}
+
+.block-title {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.check-list li {
+    font-size: 14.5px;
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+.check-list li i {
+    color: #2563eb;
+    margin-right: 10px;
+}
+
+.experience-box {
+    margin-top: 35px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.exp-text {
+    float: left;
+    width: 55%;
+}
+
+.exp-badge {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+    background-color: #eff6ff;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.exp-text h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.exp-cert {
+    float: right;
+    width: 41%;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+.exp-cert img {
+    width: 100%;
+    display: block;
+}
+
+/* ================= 4. DỰ ÁN TIÊU BIỂU ================= */
+.project-card {
+    float: left;
+    width: 32%;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-right: 2%;
+}
+
+.project-card:last-child {
+    margin-right: 0;
+}
+
+.project-img {
+    width: 100%;
+    height: 195px;
+    overflow: hidden;
+    border-bottom: 1px solid #e2e8f0;
+    background-color: #0f172a;
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.project-body {
+    padding: 22px;
+}
+
+.project-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #2563eb;
+    background-color: #eff6ff;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.project-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.project-body p {
+    font-size: 14.5px;
+    color: #475569;
+    text-align: justify;
+}
+
+/* ================= 5. LIÊN HỆ ================= */
+.contact-box {
+    width: 760px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 40px 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-icon {
+    width: 54px;
+    height: 54px;
+    border: 2px solid #2563eb;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eff6ff;
+}
+
+.contact-icon i {
+    color: #2563eb;
+    font-size: 22px;
+}
+
+.contact-desc {
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.contact-details {
+    margin-bottom: 25px;
+    font-size: 14.5px;
+}
+
+.contact-details span {
+    display: inline-block;
+    margin: 5px 12px;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.contact-details i {
+    color: #2563eb;
+    margin-right: 5px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 480px;
+    max-width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 14px;
+}
+
+.contact-form input[type="submit"] {
+    padding: 12px 35px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    background-color: #2563eb;
+    cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover {
+    background-color: #0f172a;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    padding: 20px 0 30px;
+    text-align: center;
+}
+
+.underline {
+    border-top: 1px dashed #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #64748b;
+}
