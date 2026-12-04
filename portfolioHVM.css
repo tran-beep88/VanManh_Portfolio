@@ -43,7 +43,7 @@ a {
 
 .section {
     padding: 70px 0;
-    scroll-margin-top: 70px; /* Tránh bị header che mất tiêu đề khi bấm menu */
+    scroll-margin-top: 70px;
 }
 
 .bg-light {
@@ -110,6 +110,11 @@ a {
     letter-spacing: -0.3px;
 }
 
+/* Ẩn nút menu mobile trên màn hình PC */
+.menu-toggle {
+    display: none;
+}
+
 .navigation {
     float: right;
     margin-top: 5px;
@@ -134,7 +139,6 @@ a {
     color: #0f172a;
 }
 
-/* Dấu gạch chân*/
 .navigation li a.active {
     color: #2563eb;
     font-weight: 600;
@@ -185,6 +189,7 @@ a {
     border-radius: 999px;
     margin: 0 8px;
     border: 1px solid #0f172a;
+    transition: all 0.2s ease;
 }
 
 .button a {
@@ -267,7 +272,7 @@ a {
     font-weight: 600;
 }
 
-/* ================= 3. KỸ NĂNG & KINH NGHIỆM ================= */
+/* ================= HIỆU ỨNG TƯƠNG TÁC THẺ & ẢNH ================= */
 .interactive-card {
     cursor: pointer;
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
@@ -543,4 +548,217 @@ a {
 .copyright {
     font-size: 14px;
     color: #64748b;
+}
+
+/* =========================================================
+   RESPONSIVE: TABLET VIEW (Màn hình <= 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .section-header h2 {
+        font-size: 23px;
+    }
+
+    /* Header & Menu Hamburger */
+    .menu-toggle {
+        display: inline-flex;
+        float: right;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        background-color: #eff6ff;
+        border: 1px solid #bfdbfe;
+        border-radius: 8px;
+        color: #2563eb;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        float: none;
+        clear: both;
+        width: 100%;
+        margin-top: 0;
+        padding-top: 12px;
+    }
+
+    .navigation.open {
+        display: block;
+    }
+
+    .navigation li {
+        display: block;
+        margin-left: 0;
+        border-top: 1px solid #f1f5f9;
+    }
+
+    .navigation li a {
+        display: block;
+        padding: 10px 8px;
+        border-bottom: none;
+    }
+
+    .navigation li a.active {
+        border-bottom: none;
+        border-left: 3px solid #2563eb;
+        background-color: #eff6ff;
+        padding-left: 12px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    /* Giới thiệu: xếp 1 cột, ảnh căn giữa */
+    .about-img {
+        float: none;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto 28px;
+    }
+
+    .about-img img {
+        height: 360px;
+    }
+
+    .about-info {
+        float: none;
+        width: 100%;
+    }
+
+    /* Kỹ năng & Dự án: chia lưới 2 cột trên Tablet */
+    .block-item,
+    .project-card {
+        width: 48.5%;
+        margin-right: 3%;
+        margin-bottom: 22px;
+    }
+
+    .block-item:nth-child(2n),
+    .project-card:nth-child(2n) {
+        margin-right: 0;
+    }
+
+    /* Thẻ thứ 3 tự trải ngang 100% để không bị trống góc phải */
+    .block-item:last-child,
+    .project-card:last-child {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 0;
+        min-height: auto;
+    }
+
+    /* Khối Kinh nghiệm: xếp dọc */
+    .experience-box {
+        margin-top: 25px;
+        padding: 22px;
+    }
+
+    .exp-text {
+        float: none;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .exp-cert {
+        float: none;
+        width: 100%;
+    }
+
+    /* Liên hệ */
+    .contact-box {
+        padding: 32px 22px;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE: MOBILE VIEW (Màn hình <= 480px)
+   ========================================================= */
+@media (max-width: 480px) {
+    .section {
+        padding: 45px 0;
+    }
+
+    .section-header h2 {
+        font-size: 20px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .hero-content {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .button {
+        display: block;
+        width: 100%;
+        margin: 0 0 12px 0;
+    }
+
+    /* Giới thiệu */
+    .about-img img {
+        height: 320px;
+    }
+
+    .info-list li {
+        font-size: 14px;
+    }
+
+    .info-list li b {
+        width: 120px;
+    }
+
+    /* Kỹ năng & Dự án: xếp 1 cột dọc trên điện thoại */
+    .block-item,
+    .project-card,
+    .block-item:nth-child(2n),
+    .project-card:nth-child(2n),
+    .block-item:last-child,
+    .project-card:last-child {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 18px;
+        min-height: auto;
+    }
+
+    .project-card:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Liên hệ */
+    .contact-box {
+        padding: 25px 16px;
+    }
+
+    .contact-details span {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .contact-form input[type="submit"] {
+        width: 100%;
+    }
 }

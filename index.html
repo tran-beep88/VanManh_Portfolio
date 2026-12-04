@@ -13,20 +13,24 @@
         integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Biểu tượng Tab trình duyệt -->
-     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='%23eff6ff' stroke='%23bfdbfe' stroke-width='2'/%3E%3Cpath d='M9 11l5 5-5 5M16 21h7' stroke='%232563eb' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='%23eff6ff' stroke='%23bfdbfe' stroke-width='2'/%3E%3Cpath d='M9 11l5 5-5 5M16 21h7' stroke='%232563eb' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
     <!-- Phần LK html&css -->
     <link rel="stylesheet" href="portfolioHVM.css">
-    
 </head>
 <body>
 
-    <!-- HEADER-->
+    <!-- HEADER -->
     <header class="header">
         <div class="container clearfix">
             <a href="#trang-chu" class="logo">
                 <span class="logo-icon"><i class="fa-solid fa-terminal"></i></span>
                 <span class="logo-name">vanmanh.dev</span>
             </a>
+
+            <!-- Nút Hamburger chỉ hiện trên Tablet & Mobile -->
+            <button type="button" class="menu-toggle" aria-label="Mở menu điều hướng">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
             <nav class="navigation">
                 <ul>
@@ -72,7 +76,7 @@
             <div class="about-wrapper clearfix">
                 <!-- Cột trái: Ảnh cá nhân -->
                 <div class="about-img interactive-card">
-                 <img src="./AnhCaNhan.jpg" alt="Hoàng Văn Mạnh" class="dim-img" title="Nhấp vào ảnh để làm sáng">
+                    <img src="./AnhCaNhan.jpg" alt="Hoàng Văn Mạnh" class="dim-img" title="Nhấp vào ảnh để làm sáng">
                 </div>
 
                 <!-- Cột phải: Thông tin chi tiết -->
@@ -144,7 +148,7 @@
                         <li><i class="fa-solid fa-check"></i>Cài đặt Windows, Office & phần mềm</li>
                         <li><i class="fa-solid fa-check"></i>Khắc phục lỗi hệ thống, tối ưu hiệu năng</li>
                         <li><i class="fa-solid fa-check"></i>Kiểm tra, vệ sinh & thay thế linh kiện</li>
-                        <li><i class="fa-solid fa-check"></i>Sửa chữa, lắp đặt máy in & máy tính </li>
+                        <li><i class="fa-solid fa-check"></i>Sửa chữa, lắp đặt máy in & máy tính</li>
                     </ul>
                 </div>
             </div>
@@ -271,18 +275,37 @@
         </div>
     </footer>
 
-    <!-- Script nhỏ giúp giữ dấu gạch chân ở mục menu vừa bấm hoặc đang cuộn tới -->
+    <!-- Script xử lý Menu Mobile, Scroll-spy và Hiệu ứng Thẻ/Ảnh -->
     <script>
         const navLinks = document.querySelectorAll('.nav-link');
         const sections = document.querySelectorAll('section');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navigation = document.querySelector('.navigation');
 
+        // Đóng/mở menu trên Tablet & Mobile
+        menuToggle.addEventListener('click', function () {
+            navigation.classList.toggle('open');
+            const icon = this.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        });
+
+        // Bấm vào mục menu thì gạch chân và tự thu gọn menu trên điện thoại
         navLinks.forEach(link => {
             link.addEventListener('click', function () {
                 navLinks.forEach(item => item.classList.remove('active'));
                 this.classList.add('active');
+
+                if (navigation.classList.contains('open')) {
+                    navigation.classList.remove('open');
+                    const icon = menuToggle.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-xmark');
+                }
             });
         });
 
+        // Tự động đổi mục active khi cuộn trang
         window.addEventListener('scroll', () => {
             let current = '';
             sections.forEach(section => {
@@ -314,7 +337,7 @@
             });
         });
 
-        // Hiệu ứng nhấp vào ảnh sẽ sáng lên (nhấp lần nữa trở về mức tối nhẹ ban đầu)
+        // Hiệu ứng nhấp vào ảnh sẽ sáng lên
         const dimImages = document.querySelectorAll('.dim-img');
         dimImages.forEach(img => {
             img.addEventListener('click', function (e) {
